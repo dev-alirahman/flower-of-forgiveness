@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-single/
+love-flower-standalone.html
+tools/audio-originals/
+__pycache__/
+.env
+.env.*
+.DS_Store
+Thumbs.db
