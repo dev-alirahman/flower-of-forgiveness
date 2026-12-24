@@ -1,0 +1,593 @@
+[
+ {
+  "lang": "English",
+  "text": "I am sorry",
+  "font": "latin"
+ },
+ {
+  "lang": "Hindi",
+  "text": "मुझे माफ़ कर दो",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Bengali",
+  "text": "আমাকে ক্ষমা করো",
+  "font": "bengali"
+ },
+ {
+  "lang": "French",
+  "text": "Je suis désolé",
+  "font": "latin"
+ },
+ {
+  "lang": "Spanish",
+  "text": "Lo siento",
+  "font": "latin"
+ },
+ {
+  "lang": "Portuguese",
+  "text": "Sinto muito",
+  "font": "latin"
+ },
+ {
+  "lang": "Italian",
+  "text": "Mi dispiace",
+  "font": "latin"
+ },
+ {
+  "lang": "German",
+  "text": "Es tut mir leid",
+  "font": "latin"
+ },
+ {
+  "lang": "Japanese",
+  "text": "ごめんなさい",
+  "font": "jp"
+ },
+ {
+  "lang": "Korean",
+  "text": "미안해요",
+  "font": "kr"
+ },
+ {
+  "lang": "Chinese (Simplified)",
+  "text": "对不起",
+  "font": "sc"
+ },
+ {
+  "lang": "Arabic",
+  "text": "أنا آسف",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Russian",
+  "text": "Прости меня",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkish",
+  "text": "Özür dilerim",
+  "font": "latin"
+ },
+ {
+  "lang": "Thai",
+  "text": "ฉันขอโทษ",
+  "font": "thai"
+ },
+ {
+  "lang": "Greek",
+  "text": "Λυπάμαι",
+  "font": "greek"
+ },
+ {
+  "lang": "Dutch",
+  "text": "Het spijt me",
+  "font": "latin"
+ },
+ {
+  "lang": "Indonesian",
+  "text": "Maafkan aku",
+  "font": "latin"
+ },
+ {
+  "lang": "Chinese (Traditional)",
+  "text": "對不起",
+  "font": "tc"
+ },
+ {
+  "lang": "Marathi",
+  "text": "मला माफ कर",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Nepali",
+  "text": "मलाई माफ गर",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Tamil",
+  "text": "என்னை மன்னிக்கவும்",
+  "font": "tamil"
+ },
+ {
+  "lang": "Telugu",
+  "text": "నన్ను క్షమించు",
+  "font": "telugu"
+ },
+ {
+  "lang": "Gujarati",
+  "text": "મને માફ કર",
+  "font": "gujarati"
+ },
+ {
+  "lang": "Kannada",
+  "text": "ನನ್ನನ್ನು ಕ್ಷಮಿಸು",
+  "font": "kannada"
+ },
+ {
+  "lang": "Malayalam",
+  "text": "എന്നോട് ക്ഷമിക്കൂ",
+  "font": "malayalam"
+ },
+ {
+  "lang": "Punjabi",
+  "text": "ਮੈਨੂੰ ਮਾਫ਼ ਕਰ ਦਿਓ",
+  "font": "gurmukhi"
+ },
+ {
+  "lang": "Odia",
+  "text": "ମୋତେ କ୍ଷମା କର",
+  "font": "oriya"
+ },
+ {
+  "lang": "Urdu",
+  "text": "مجھے معاف کر دو",
+  "font": "urdu",
+  "rtl": true
+ },
+ {
+  "lang": "Persian",
+  "text": "متأسفم",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Hebrew",
+  "text": "אני מצטער",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Sinhala",
+  "text": "මට සමාවෙන්න",
+  "font": "sinhala"
+ },
+ {
+  "lang": "Khmer",
+  "text": "ខ្ញុំសុំទោស",
+  "font": "khmer"
+ },
+ {
+  "lang": "Armenian",
+  "text": "Ներիր ինձ",
+  "font": "armenian"
+ },
+ {
+  "lang": "Georgian",
+  "text": "ბოდიში",
+  "font": "georgian"
+ },
+ {
+  "lang": "Amharic",
+  "text": "ይቅርታ",
+  "font": "ethiopic"
+ },
+ {
+  "lang": "Ukrainian",
+  "text": "Пробач мені",
+  "font": "latin"
+ },
+ {
+  "lang": "Kazakh",
+  "text": "Кешір мені",
+  "font": "latin"
+ },
+ {
+  "lang": "Mongolian",
+  "text": "Уучлаарай",
+  "font": "latin"
+ },
+ {
+  "lang": "Vietnamese",
+  "text": "Tôi xin lỗi",
+  "font": "latin"
+ },
+ {
+  "lang": "Filipino",
+  "text": "Patawad",
+  "font": "latin"
+ },
+ {
+  "lang": "Malay",
+  "text": "Saya minta maaf",
+  "font": "latin"
+ },
+ {
+  "lang": "Swahili",
+  "text": "Samahani",
+  "font": "latin"
+ },
+ {
+  "lang": "Zulu",
+  "text": "Ngiyaxolisa",
+  "font": "latin"
+ },
+ {
+  "lang": "Polish",
+  "text": "Przepraszam",
+  "font": "latin"
+ },
+ {
+  "lang": "Czech",
+  "text": "Omlouvám se",
+  "font": "latin"
+ },
+ {
+  "lang": "Hungarian",
+  "text": "Sajnálom",
+  "font": "latin"
+ },
+ {
+  "lang": "Romanian",
+  "text": "Îmi pare rău",
+  "font": "latin"
+ },
+ {
+  "lang": "Swedish",
+  "text": "Förlåt mig",
+  "font": "latin"
+ },
+ {
+  "lang": "Norwegian",
+  "text": "Unnskyld",
+  "font": "latin"
+ },
+ {
+  "lang": "Danish",
+  "text": "Undskyld",
+  "font": "latin"
+ },
+ {
+  "lang": "Finnish",
+  "text": "Olen pahoillani",
+  "font": "latin"
+ },
+ {
+  "lang": "Icelandic",
+  "text": "Fyrirgefðu mér",
+  "font": "latin"
+ },
+ {
+  "lang": "Irish",
+  "text": "Tá brón orm",
+  "font": "latin"
+ },
+ {
+  "lang": "Welsh",
+  "text": "Mae'n ddrwg gen i",
+  "font": "latin"
+ },
+ {
+  "lang": "Catalan",
+  "text": "Em sap greu",
+  "font": "latin"
+ },
+ {
+  "lang": "Hawaiian",
+  "text": "E kala mai iaʻu",
+  "font": "latin"
+ },
+ {
+  "lang": "Māori",
+  "text": "Aroha mai",
+  "font": "latin"
+ },
+ {
+  "lang": "Esperanto",
+  "text": "Mi bedaŭras",
+  "font": "latin"
+ },
+ {
+  "lang": "Sanskrit",
+  "text": "मां क्षमस्व",
+  "font": "devanagari"
+ },
+ {
+  "lang": "Assamese",
+  "text": "মোক ক্ষমা কৰা",
+  "font": "bengali"
+ },
+ {
+  "lang": "Korean (formal)",
+  "text": "죄송합니다",
+  "font": "kr"
+ },
+ {
+  "lang": "Lao",
+  "text": "ຂ້ອຍຂໍໂທດ",
+  "font": "lao"
+ },
+ {
+  "lang": "Burmese",
+  "text": "တောင်းပန်ပါတယ်",
+  "font": "myanmar"
+ },
+ {
+  "lang": "Pashto",
+  "text": "بخښنه غواړم",
+  "font": "arabic",
+  "rtl": true
+ },
+ {
+  "lang": "Yiddish",
+  "text": "אַנטשולדיקט מיר",
+  "font": "hebrew",
+  "rtl": true
+ },
+ {
+  "lang": "Afrikaans",
+  "text": "Ek is jammer",
+  "font": "latin"
+ },
+ {
+  "lang": "Albanian",
+  "text": "Më fal",
+  "font": "latin"
+ },
+ {
+  "lang": "Basque",
+  "text": "Barkatu",
+  "font": "latin"
+ },
+ {
+  "lang": "Belarusian",
+  "text": "Прабач мне",
+  "font": "latin"
+ },
+ {
+  "lang": "Bulgarian",
+  "text": "Съжалявам",
+  "font": "latin"
+ },
+ {
+  "lang": "Croatian",
+  "text": "Žao mi je",
+  "font": "latin"
+ },
+ {
+  "lang": "Serbian",
+  "text": "Жао ми је",
+  "font": "latin"
+ },
+ {
+  "lang": "Macedonian",
+  "text": "Жал ми е",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovak",
+  "text": "Prepáč mi",
+  "font": "latin"
+ },
+ {
+  "lang": "Slovenian",
+  "text": "Žal mi je",
+  "font": "latin"
+ },
+ {
+  "lang": "Estonian",
+  "text": "Mul on kahju",
+  "font": "latin"
+ },
+ {
+  "lang": "Latvian",
+  "text": "Piedod man",
+  "font": "latin"
+ },
+ {
+  "lang": "Lithuanian",
+  "text": "Atsiprašau",
+  "font": "latin"
+ },
+ {
+  "lang": "Galician",
+  "text": "Síntoo",
+  "font": "latin"
+ },
+ {
+  "lang": "Luxembourgish",
+  "text": "Et deet mir leed",
+  "font": "latin"
+ },
+ {
+  "lang": "Maltese",
+  "text": "Jiddispjaċini",
+  "font": "latin"
+ },
+ {
+  "lang": "Scottish Gaelic",
+  "text": "Tha mi duilich",
+  "font": "latin"
+ },
+ {
+  "lang": "Faroese",
+  "text": "Orsaka meg",
+  "font": "latin"
+ },
+ {
+  "lang": "Breton",
+  "text": "Digarez",
+  "font": "latin"
+ },
+ {
+  "lang": "Occitan",
+  "text": "O planhi",
+  "font": "latin"
+ },
+ {
+  "lang": "Corsican",
+  "text": "Scusami",
+  "font": "latin"
+ },
+ {
+  "lang": "West Frisian",
+  "text": "It spyt my",
+  "font": "latin"
+ },
+ {
+  "lang": "Yoruba",
+  "text": "Ẹ má bínú",
+  "font": "latin"
+ },
+ {
+  "lang": "Igbo",
+  "text": "Ndo",
+  "font": "latin"
+ },
+ {
+  "lang": "Hausa",
+  "text": "Yi haƙuri",
+  "font": "latin"
+ },
+ {
+  "lang": "Somali",
+  "text": "Waan ka xumahay",
+  "font": "latin"
+ },
+ {
+  "lang": "Xhosa",
+  "text": "Ndiyaxolisa",
+  "font": "latin"
+ },
+ {
+  "lang": "Malagasy",
+  "text": "Miala tsiny aho",
+  "font": "latin"
+ },
+ {
+  "lang": "Kinyarwanda",
+  "text": "Mbabarira",
+  "font": "latin"
+ },
+ {
+  "lang": "Tswana",
+  "text": "Ke kopa maitshwarelo",
+  "font": "latin"
+ },
+ {
+  "lang": "Shona",
+  "text": "Ndine urombo",
+  "font": "latin"
+ },
+ {
+  "lang": "Chichewa",
+  "text": "Pepani",
+  "font": "latin"
+ },
+ {
+  "lang": "Lingala",
+  "text": "Limbisa ngai",
+  "font": "latin"
+ },
+ {
+  "lang": "Wolof",
+  "text": "Baal ma",
+  "font": "latin"
+ },
+ {
+  "lang": "Oromo",
+  "text": "Dhiifama",
+  "font": "latin"
+ },
+ {
+  "lang": "Azerbaijani",
+  "text": "Üzr istəyirəm",
+  "font": "latin"
+ },
+ {
+  "lang": "Uzbek",
+  "text": "Kechirasiz",
+  "font": "latin"
+ },
+ {
+  "lang": "Turkmen",
+  "text": "Bagyşlaň",
+  "font": "latin"
+ },
+ {
+  "lang": "Kyrgyz",
+  "text": "Кечир мени",
+  "font": "latin"
+ },
+ {
+  "lang": "Tatar",
+  "text": "Гафу ит",
+  "font": "latin"
+ },
+ {
+  "lang": "Tajik",
+  "text": "Маро бубахш",
+  "font": "latin"
+ },
+ {
+  "lang": "Kurdish (Kurmanji)",
+  "text": "Bibore",
+  "font": "latin"
+ },
+ {
+  "lang": "Javanese",
+  "text": "Nyuwun pangapunten",
+  "font": "latin"
+ },
+ {
+  "lang": "Sundanese",
+  "text": "Hapunten",
+  "font": "latin"
+ },
+ {
+  "lang": "Cebuano",
+  "text": "Pasayloa ko",
+  "font": "latin"
+ },
+ {
+  "lang": "Samoan",
+  "text": "Faamalie atu",
+  "font": "latin"
+ },
+ {
+  "lang": "Tongan",
+  "text": "Fakamolemole",
+  "font": "latin"
+ },
+ {
+  "lang": "Fijian",
+  "text": "Vosoti au",
+  "font": "latin"
+ },
+ {
+  "lang": "Haitian Creole",
+  "text": "Mwen regrèt sa",
+  "font": "latin"
+ },
+ {
+  "lang": "Quechua",
+  "text": "Pampachaway",
+  "font": "latin"
+ },
+ {
+  "lang": "Guarani",
+  "text": "Eñyrõ chéve",
+  "font": "latin"
+ }
+]
